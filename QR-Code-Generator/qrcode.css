@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.qr-container{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+    box-shadow: 2px 1px 14px 1px;
+    background-color: white;
+    font-family: cursive;
+}
+
+h2{
+    text-align: center
+}
+
+#qr-input{
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px;
+    font-family: cursive;
+}
+
+#qr-generate-btn{
+    background-color: green;
+    font-size: 15px;
+    display: block;
+    border-radius: 5px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-family: cursive;
+    border: none;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+#qr-image{
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+}
