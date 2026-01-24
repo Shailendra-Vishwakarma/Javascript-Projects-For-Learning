@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #607D8B;
+    color: white;
+    height: 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10000;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    padding-left: 40px;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    font-size: 1.2rem;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.image-container {
+    position: relative;
+    display: block;
+}
+
+.image-container img {
+    width: 100%;
+    object-fit: cover;
+    height: 600px;
+
+}
+
+#CyberSploit {
+    font-size: 8rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: darkslategrey;
+    border-radius: 10px
+}
+
+.footer {
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.copyright {
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 10px;
+}
