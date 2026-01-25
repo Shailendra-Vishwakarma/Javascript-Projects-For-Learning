@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: slategrey;
+    display: flex;
+    justify-content: center;
+}
+
+.cards {
+    height: 150px;
+    width: 150px;
+    background-color: white;
+    font-size: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 2px 2px;
+    border-radius: 2px;
+    margin: 10px;
+}
+
+.scrollbar {
+    height: 5px;
+    background-color: chocolate;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
