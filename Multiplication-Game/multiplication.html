@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Game</title>
+    <link rel="stylesheet" href="multiplication.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="gamelevel">
+            <label for="level">Select Level:</label>
+            <select id="level">
+                <option value="10">Level 1 (Easy)</option>
+                <option value="50">Level 2 (Easy +)</option>
+                <option value="100">Level 3 (Medium)</option>
+                <option value="1000">Level 4 (Medium +)</option>
+                <option value="2000">Level 5 (Hard)</option>
+            </select>
+        </div>
+        <div class="score">
+            <span>Score : </span>
+            <span id="score-value">0</span>
+        </div>
+        <div class="question">
+            <span id="questtion">What is </span>
+            <span id="num1">3</span>
+            <span>X</span>
+            <span id="num2">5</span>
+            <span>?</span>
+        </div>
+        <div class="input-container">
+            <input type="text" placeholder="Enter Your Answer" value="" id="input">
+        </div>
+        <div class="submit">
+            <button id="submit">Submit</button>
+        </div>
+    </div>
+    <script src="multiplication.js"></script>
+</body>
+
+</html>
